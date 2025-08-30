@@ -1,0 +1,26 @@
+# local ripgrep .ignore file
+.ignore
+
+# Git patch/diff files
+*.rej
+*.orig
+
+# OSX
+.DS_Store
+
+# local log files
+*.out
+*.log
+
+# Terraform files
+*.tfstate*
+.terraform/
+*personal.tfvars
+
+__pycache__
+
+# Exclude any docker-compose env files, they may contain secrets
+docker-compose/vars/*.env
+
+# Zip files
+*.zip
